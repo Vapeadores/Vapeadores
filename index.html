@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tienda de Vapers</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Vapeadores</h1>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#carrito">Carrito</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>No te quedes sin tu vaper</h2>
+  </section>
+
+  <section id="catalogo" class="products">
+    <div class="product" data-id="1">
+      <img src="https://images.unsplash.com/photo-1584263669950-27b7c7b5de7d" alt="Vaper 1" />
+      <h3>Vaper Bang king 85k </h3>
+      <p class="price">$17.00</p>
+      <button class="add-to-cart">Agregar al carrito</button>
+    </div>
+    <div class="product" data-id="2">
+      <img src="https://images.unsplash.com/photo-1594300812192-c03c6e7c6452" alt="Vaper 2" />
+      <h3>Cloud Beast Pro</h3>
+      <p class="price">$64.99</p>
+      <button class="add-to-cart">Agregar al carrito</button>
+    </div>
+    <div class="product" data-id="3">
+      <img src="https://images.unsplash.com/photo-1605126922674-46b6e9928d0e" alt="Vaper 3" />
+      <h3>Smok X-Priv</h3>
+      <p class="price">$79.99</p>
+      <button class="add-to-cart">Agregar al carrito</button>
+    </div>
+  </section>
+
+  <section id="carrito" class="cart">
+    <h2>🛒 Tu carrito</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: <span id="total">$0.00</span></p>
+    <button onclick="vaciarCarrito()">Vaciar carrito</button>
+    <button onclick="realizarCompra()">Finalizar compra</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Vapeadores Shop | info@vapeshop.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
